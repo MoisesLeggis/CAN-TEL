@@ -26,3 +26,9 @@ Se desarrolló un script en Python que actúa como un "Antivirus Automotriz" (ID
 * **Ingeniería de Software:** Operaciones Bitwise, lógica de control de estado, limpieza dinámica de interfaces de terminal (CLI).
 * **Sector:** Automotive Cybersecurity / Embedded Systems Security / IoT.
 
+## Demostracion - Converger Velocidad
+
+https://github.com/user-attachments/assets/8c68de37-8efb-4300-a8bd-a2121f0c64ea
+
+
+
